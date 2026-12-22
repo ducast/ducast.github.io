@@ -1,11 +1,14 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.ducast.boardie",
       "sha256_cert_fingerprints": [
-        "BB:D8:2C:8E:69:5A:19:21:61:AB:77:2A:8F:2E:FA:56:DC:A5:61:E2:B1:CE:D5:B2:EB:7B:D7:27:4F:74:94:9C"
+        "BB:D8:2C:8E:69:5A:19:21:61:AB:77:2A:8F:2E:FA:56:DC:A5:61:E2:B1:CE:D5:B2:EB:7B:D7:27:4F:74:94:9C",
+        "2C:81:62:B7:5C:91:0A:10:16:A2:C4:3F:21:42:A4:E7:09:C7:7E:E8:B4:7C:0D:BB:C5:AE:D8:C3:59:67:6C:17"
       ]
     }
   }

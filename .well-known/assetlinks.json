@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ducast.boardie",
+      "sha256_cert_fingerprints": [
+        "BB:D8:2C:8E:69:5A:19:21:61:AB:77:2A:8F:2E:FA:56:DC:A5:61:E2:B1:CE:D5:B2:EB:7B:D7:27:4F:74:94:9C"
+      ]
+    }
+  }
+]

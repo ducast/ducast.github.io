@@ -4,7 +4,8 @@
       {
         "appIDs": ["V83FC58H2L.io.github.ducast.boardie"],
         "components": [
-          { "/": "/public/boardie/sala/*", "comment": "Convite para uma sala do BoarDie" }
+          { "/": "/public/boardie/sala/*", "comment": "Convite para uma sala do BoarDie" },
+          { "/": "/public/boardie/amigo/*", "comment": "Link de amizade do BoarDie" }
         ]
       }
     ]
